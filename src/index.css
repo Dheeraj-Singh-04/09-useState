@@ -1,0 +1,43 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+body {
+  display: flex;
+}
+h1 {
+  padding: 80px 80px;
+  background-color: grey;
+  width: fit-content;
+  font-weight: 700;
+  font-size: 100px;
+  margin-left: 70px;
+  border-radius: 10px;
+}
+.btn {
+  display: flex;
+  justify-content: space-between;
+  width: 450px;
+}
+button {
+  padding: 30px 50px;
+  border-radius: 10px;
+  font-size: 20px;
+  border: none;
+}
+h4 {
+  padding: 40px 40px;
+  background-color: grey;
+  border-radius: 10px;
+  color: black;
+}
